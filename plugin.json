@@ -1,0 +1,17 @@
+{
+  "name": "aut-ffmpeg-audio-video-batch",
+  "displayName": "Automated FFmpeg Video Transcoding, Clipping, and Subtitle Burn-In (Tự động hóa chuyển mã, cắt ghép video và chèn phụ đề bằng FFmpeg)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/aut-ffmpeg-audio-video-batch",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Automated FFmpeg Video Transcoding, Clipping, and Subtitle Burn-In | Tự động hóa chuyển mã, cắt ghép video và chèn phụ đề bằng FFmpeg - Xây dựng pipeline FFmpeg xử lý hàng loạt để",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply aut-ffmpeg-audio-video-batch (Tự động hóa chuyển mã, cắt ghép video và chèn phụ đề bằng FFmpeg) to my current task",
+    "Validate inputs and checklist for aut-ffmpeg-audio-video-batch"
+  ]
+}
